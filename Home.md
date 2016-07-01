@@ -12,7 +12,7 @@ download noxDB.savf and place it the IBMi IFS as
 **crtsavf qtemp/noxDB**
 
 3:
-**CPYFRMSTMF FROMSTMF('/tmp/noxDB.savf') TOMBR('/QSYS.LIB/QTEMP.LIB/NOXDB.file') MBROPT('*'REPLACE) CVTDTA('*'NONE)**                             
+**CPYFRMSTMF FROMSTMF('/tmp/noxDB.savf') TOMBR('/QSYS.LIB/QTEMP.LIB/NOXDB.file') MBROPT(+REPLACE) CVTDTA(+NONE)**                             
 
 4:
 **RSTLIB SAVLIB(NOXDB) DEV(*SAVF) SAVF(QTEMP/NOXDB)**
