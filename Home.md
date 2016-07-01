@@ -5,7 +5,7 @@ Welcome to the noxDB wiki!
 If you simply want to use noxDB in your RPG program, then the easiest way is to restore the NOXDB library.
 
 1:
-download noxDB.savf and place it the IBMi IFS as 
+download noxDB.savf (klick on RAW) and place it the IBMi IFS as 
 **/tmp/noxDB.savf**
 
 2:
