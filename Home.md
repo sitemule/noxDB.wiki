@@ -19,7 +19,9 @@ download noxDB.savf and place it the IBMi IFS as
 
 
 Now take a look at the source file NOXDB/QJXSAMPLE
+[QJXSAMPLE/JSONSQL06C.RPGLE](https://github.com/NielsLiisberg/noxDB/blob/master/QJXSAMPLE/JSONSQL06C.RPGLE)
+Yep !! it's that easy 
 
-Here is a site where all the JSON is provided by NOXDB 
+Here is a site where all the JSON is provided by NOXDB and the IceBreak server 
 [http://sitemule.com/](http://sitemule.com/)
  
